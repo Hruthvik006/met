@@ -1,1 +1,1 @@
-this was my firsty program using jav
+this was my first program using jav
